@@ -60,19 +60,15 @@ export default siteConfig({
   navigationLinks: [
     {
       title: 'Home',
-      pageId: '2117e1f4c15680efa130e2f9f7c5d582'
+      pageId: 'Jacob-Mannix-2117e1f4c15680efa130e2f9f7c5d582'
     },
     {
       title: 'Recipes',
-      pageId: '2117e1f4c1568072859fce9a5ca710fe'
+      pageId: 'Pages-2117e1f4c156800d9b94ffbe71b3928e'
     },
     {
       title: 'Games',
-      pageId: '2117e1f4c156801c9fc6f2a628e26baa'
-    },
-    {
-      title: 'Temp',
-      pageId: 'Temp-2117e1f4c156800d9b94ffbe71b3928e'
+      pageId: '2117e1f4c156802fbb50da298a5785b6'
     }
   ]
 })
