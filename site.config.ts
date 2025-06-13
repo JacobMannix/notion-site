@@ -59,6 +59,10 @@ export default siteConfig({
   navigationStyle: 'custom',
   navigationLinks: [
     {
+      title: 'Home',
+      pageId: '2117e1f4c15680efa130e2f9f7c5d582'
+    },
+    {
       title: 'Recipes',
       pageId: '6b2e7d96bc654233997b6a088dcae0b2'
     },
