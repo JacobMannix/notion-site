@@ -40,12 +40,13 @@ export default siteConfig({
 
   // map of notion page IDs to URL paths (optional)
   // any pages defined here will override their default URL paths
-  // example:
-  //
-  // pageUrlOverrides: {
-  //   '/foo': '067dd719a912471ea9a3ac10710e7fdf',
-  //   '/bar': '0be6efce9daf42688f65c76b89f8eb27'
-  // }
+
+  pageUrlOverrides: {
+    '/recipes': '6b2e7d96bc654233997b6a088dcae0b2',
+    '/games': '1d27e1f4c1568086bacdf0df9b6e996e',
+    '/onetwofc': '1c77e1f4c15680209b12f4856771721d'
+  }
+  
   pageUrlOverrides: null,
 
   // whether to use the default notion navigation style or a custom one with links to
