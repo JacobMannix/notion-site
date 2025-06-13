@@ -39,6 +39,7 @@ export function FooterImpl() {
         Copyright {currentYear} {config.author}
       </div>
 
+      {/*}
       <div className={styles.settings}>
         {hasMounted && (
           <a
@@ -52,6 +53,7 @@ export function FooterImpl() {
           </a>
         )}
       </div>
+      */}
 
       <div className={styles.social}>
         {config.twitter && (
