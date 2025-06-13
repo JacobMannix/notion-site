@@ -14,7 +14,7 @@ export default siteConfig({
   author: 'Jacob Mannix',
 
   // open graph metadata (optional)
-  // description: 'Notion Site',
+  description: 'Personal site of Jacob Mannix',
 
   // social usernames (optional)
   // twitter: '',
@@ -41,26 +41,30 @@ export default siteConfig({
   // map of notion page IDs to URL paths (optional)
   // any pages defined here will override their default URL paths
 
-  pageUrlOverrides: {
-    '/recipes': '6b2e7d96bc654233997b6a088dcae0b2',
-    '/games': '1d27e1f4c1568086bacdf0df9b6e996e',
-    '/onetwofc': '1c77e1f4c15680209b12f4856771721d'
-  },
+  // pageUrlOverrides: {
+  //   '/recipes': '6b2e7d96bc654233997b6a088dcae0b2',
+  //   '/games': '1d27e1f4c1568086bacdf0df9b6e996e',
+  //   '/onetwofc': '1c77e1f4c15680209b12f4856771721d'
+  // },
   
-  // pageUrlOverrides: null,
+  pageUrlOverrides: null,
+
+  //   pageUrlAdditions: {
+  //   '/the-social-audio-revolution': 'c4deaf33cc924ad7a5b9f69c6ae04a01'
+  // },
 
   // whether to use the default notion navigation style or a custom one with links to
   // important pages. To use `navigationLinks`, set `navigationStyle` to `custom`.
   navigationStyle: 'default'
   // navigationStyle: 'custom',
-  // navigationLinks: [
-  //   {
-  //     title: 'About',
-  //     pageId: 'f1199d37579b41cbabfc0b5174f4256a'
-  //   },
-  //   {
-  //     title: 'Contact',
-  //     pageId: '6a29ebcb935a4f0689fe661ab5f3b8d1'
-  //   }
-  // ]
+  navigationLinks: [
+    {
+      title: 'Recipes',
+      pageId: '6b2e7d96bc654233997b6a088dcae0b2'
+    },
+    {
+      title: 'Games',
+      pageId: '1d27e1f4c1568086bacdf0df9b6e996e'
+    }
+  ]
 })
