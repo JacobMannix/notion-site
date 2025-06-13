@@ -3,14 +3,19 @@
   "short_name": "Home",
   "icons": [
     {
-      "src": "/favicon.png",
+      "src": "/favicon-16x16.png",
+      "type": "image/png",
+      "sizes": "16x16"
+    },
+        {
+      "src": "/favicon-32x32.png",
       "type": "image/png",
       "sizes": "32x32"
     },
     {
-      "src": "/favicon-128x128.png",
+      "src": "/favicon.png",
       "type": "image/png",
-      "sizes": "128x128"
+      "sizes": "48x48"
     },
     {
       "src": "/favicon-192x192.png",
