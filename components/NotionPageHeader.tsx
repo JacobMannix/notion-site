@@ -5,7 +5,7 @@ import cs from 'classnames'
 import * as React from 'react'
 import { Breadcrumbs, Header, useNotionContext } from 'react-notion-x' //Search, 
 
-import { navigationLinks, navigationStyle } from '@/lib/config' //isSearchEnabled, 
+import { navigationLinks, navigationStyle } from '@/lib/config' //isSearchEnabled, .
 import { useDarkMode } from '@/lib/use-dark-mode'
 
 import styles from './styles.module.css'
