@@ -69,6 +69,10 @@ export default siteConfig({
     {
       title: 'Games',
       pageId: '2117e1f4c156801c9fc6f2a628e26baa'
+    },
+    {
+      title: 'Temp',
+      pageId: 'Temp-2117e1f4c156800d9b94ffbe71b3928e'
     }
   ]
 })
