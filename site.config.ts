@@ -11,7 +11,7 @@ export default siteConfig({
   // basic site info (required)
   name: 'Notion Site',
   domain: 'jmannix.com',
-  author: 'jacob Mannix',
+  author: 'Jacob Mannix',
 
   // open graph metadata (optional)
   // description: 'Notion Site',
