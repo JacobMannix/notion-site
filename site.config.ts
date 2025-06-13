@@ -49,7 +49,7 @@ export default siteConfig({
   
   pageUrlOverrides: null,
 
-    pageUrlAdditions: {
+  pageUrlAdditions: {
     '/onetwofc': '1c77e1f4c15680209b12f4856771721d'
   },
 
