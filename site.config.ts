@@ -50,7 +50,7 @@ export default siteConfig({
   pageUrlOverrides: null,
 
   pageUrlAdditions: {
-    '/onetwofc': '1c77e1f4c15680209b12f4856771721d'
+    '/onetwofc': 'c77e1f4c15680209b12f4856771721d'
   },
 
   // whether to use the default notion navigation style or a custom one with links to
@@ -70,6 +70,5 @@ export default siteConfig({
       title: 'Games',
       pageId: '2117e1f4c156801c9fc6f2a628e26baa'
     }
-    // more header links
   ]
 })
