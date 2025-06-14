@@ -2,11 +2,11 @@ import { siteConfig } from './lib/site-config'
 
 export default siteConfig({
   // the site's root Notion page (required)
-  rootNotionPageId: '78fc5a4b88d74b0e824e29407e9f1ec1',
+  rootNotionPageId: '2117e1f4c15680efa130e2f9f7c5d582',
 
   // if you want to restrict pages to a single notion workspace (optional)
   // (this should be a Notion ID; see the docs for how to extract this)
-  rootNotionSpaceId: 'fde5ac74eea345278f004482710e1af3',
+  rootNotionSpaceId: null,
 
   // basic site info (required)
   name: 'Transitive Bullshit',
@@ -63,6 +63,10 @@ export default siteConfig({
     {
       title: 'Contacts',
       pageId: '9a7ddf2973444067bbc5ce0a4e0e0058'
+    },
+    {
+      title: 'Receipes',
+      pageId: '2117e1f4c1568072859fce9a5ca710fe'
     }
   ]
 })
