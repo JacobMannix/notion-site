@@ -63,8 +63,8 @@ export default siteConfig({
       pageId: '2117e1f4c15680efa130e2f9f7c5d582'
     },
     {
-      title: 'Food',
-      pageId: '2117e1f4c1568021909bf0234e5f9f7c'
+      title: 'Recipes',
+      pageId: '2127e1f4c1568057a432d673d17d5c6b'
     },
     {
       title: 'Games',
