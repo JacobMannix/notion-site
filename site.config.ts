@@ -2,32 +2,32 @@ import { siteConfig } from './lib/site-config'
 
 export default siteConfig({
   // the site's root Notion page (required)
-  rootNotionPageId: '2117e1f4c15680efa130e2f9f7c5d582',
+  rootNotionPageId: '78fc5a4b88d74b0e824e29407e9f1ec1',
 
   // if you want to restrict pages to a single notion workspace (optional)
   // (this should be a Notion ID; see the docs for how to extract this)
-  rootNotionSpaceId: null,
+  rootNotionSpaceId: 'fde5ac74eea345278f004482710e1af3',
 
   // basic site info (required)
-  name: 'Notion Site',
-  domain: 'jmannix.com',
-  author: 'Jacob Mannix',
+  name: 'Transitive Bullshit',
+  domain: 'transitivebullsh.it',
+  author: 'Travis Fischer',
 
   // open graph metadata (optional)
-  description: 'Personal site of Jacob Mannix',
+  description: 'Personal site of Travis Fischer aka Transitive Bullshit',
 
   // social usernames (optional)
-  // twitter: '',
-  // github: 'jacobmannix',
-  // linkedin: 'jacobmannix',
+  twitter: 'transitive_bs',
+  github: 'transitive-bullshit',
+  linkedin: 'fisch2',
   // mastodon: '#', // optional mastodon profile URL, provides link verification
   // newsletter: '#', // optional newsletter URL
   // youtube: '#', // optional youtube channel name or `channel/UCGbXXXXXXXXXXXXXXXXXXXXXX`
 
   // default notion icon and cover images for site-wide consistency (optional)
   // page-specific values will override these site-wide defaults
-  defaultPageIcon: null,
-  defaultPageCover: null,
+  defaultPageIcon: 'https://transitivebullsh.it/page-icon.png',
+  defaultPageCover: 'https://transitivebullsh.it/page-cover.jpg',
   defaultPageCoverPosition: 0.5,
 
   // whether or not to enable support for LQIP preview images (optional)
@@ -40,35 +40,29 @@ export default siteConfig({
 
   // map of notion page IDs to URL paths (optional)
   // any pages defined here will override their default URL paths
-
+  // example:
+  //
   // pageUrlOverrides: {
-  //   '/recipes': '6b2e7d96bc654233997b6a088dcae0b2',
-  //   '/games': '1d27e1f4c1568086bacdf0df9b6e996e',
-  //   '/onetwofc': '1c77e1f4c15680209b12f4856771721d'
-  // },
-  
+  //   '/foo': '067dd719a912471ea9a3ac10710e7fdf',
+  //   '/bar': '0be6efce9daf42688f65c76b89f8eb27'
+  // }
   pageUrlOverrides: null,
 
   pageUrlAdditions: {
-    '/onetwofc': '1c77e1f4c15680209b12f4856771721d'
+    '/the-social-audio-revolution': 'c4deaf33cc924ad7a5b9f69c6ae04a01'
   },
 
   // whether to use the default notion navigation style or a custom one with links to
-  // important pages. To use `navigationLinks`, set `navigationStyle` to `custom`.
-  // navigationStyle: 'default'
+  // important pages
   navigationStyle: 'custom',
   navigationLinks: [
     {
-      title: 'Home',
-      pageId: '2117e1f4c15680efa130e2f9f7c5d582'
+      title: 'About',
+      pageId: '8d0062776d0c4afca96eb1ace93a7538'
     },
     {
-      title: 'Recipes',
-      pageId: '2127e1f4c1568057a432d673d17d5c6b'
-    },
-    {
-      title: 'Games',
-      pageId: '2117e1f4c156802fbb50da298a5785b6'
+      title: 'Contacts',
+      pageId: '9a7ddf2973444067bbc5ce0a4e0e0058'
     }
   ]
 })
